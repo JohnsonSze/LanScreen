@@ -1,0 +1,26 @@
+/tools/
+/build/
+/secret.key
+/signing.keystore
+/LanScreenServer.exe
+/LanScreen-TV.apk
+*.part
+*.apk
+*.exe
+*.keystore
+*.jks
+*.p12
+.vs/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Additional local and generated files
+Secret.java
+*.key
+*.pem
+*.pfx
+.env
+.env.*
+*.log
+.vscode/
